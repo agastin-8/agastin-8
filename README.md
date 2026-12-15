@@ -32,7 +32,7 @@ Aspiring Software Engineer | AI Enthusiast
 ## 🚀 My Projects
 
 - FoodResQ
-- FitAI
+- Meditimeline
 - Inventory Management System
 - Personal Portfolio Website
 
