@@ -46,3 +46,16 @@ Aspiring Software Engineer | AI Enthusiast
 <h3 align="center">
   Learning | Building | Innovating 🚀
 </h3>
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=agastin-8&show_icons=true&theme=tokyonight" width="48%" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agastin-8&layout=compact&theme=tokyonight" width="48%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=agastin-8&theme=tokyonight" />
+</p>
