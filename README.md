@@ -51,8 +51,15 @@ Aspiring Software Engineer | AI Enthusiast
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=agastin-8&show_icons=true&theme=tokyonight" width="48%" />
   
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agastin-8&layout=compact&theme=tokyonight" width="48%" />
-</p>
+  ## 💻 My Technical Skills
+
+| Programming Language | Proficiency |
+|---|---:|
+| 🐍 Python | 40% |
+| ☕ Java | 20% |
+| 🗄️ SQL | 20% |
+| 🌐 HTML & CSS | 15% |
+| 🟨 JavaScript | 5% |
 
 ## 🔥 Contribution Streak
 
