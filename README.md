@@ -49,7 +49,7 @@ Aspiring Software Engineer | AI Enthusiast
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=agastin-8&show_icons=true&theme=tokyonight" width="48%" />
+  
   
   ## 💻 My Technical Skills
 
