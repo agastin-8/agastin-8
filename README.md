@@ -46,7 +46,7 @@ Aspiring Software Engineer | AI Enthusiast
 <h3 align="center">
   Learning | Building | Innovating 🚀
 </h3>
-## 📊 GitHub Statistics
+
 
 <p align="center">
   
@@ -61,8 +61,3 @@ Aspiring Software Engineer | AI Enthusiast
 | 🌐 HTML & CSS | 15% |
 | 🟨 JavaScript | 5% |
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=agastin-8&theme=tokyonight" />
-</p>
