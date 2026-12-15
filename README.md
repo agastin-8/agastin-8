@@ -21,11 +21,7 @@
 
 ---
 
-## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,git,github,vscode" />
-</p>
 
 ---
 
