@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm AGASTIN J</h1>
 
-<!--
-**agastin-8/agastin-8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Aspiring Software Engineer | AI Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Passionate about building projects and learning new technologies.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science Engineering Student
+- 💻 Aspiring Software Engineer
+- 🤖 Interested in Artificial Intelligence 
+- 🌱 Currently learning Python and Web Development
+- 🚀 Building real-world projects
+- 🎯 Always learning and improving my skills
+
+## 🛠️ Technologies & Tools
+
+- Python
+- Java
+- JavaScript
+- HTML
+- CSS
+- React
+- Git & GitHub
+
+## 🚀 My Projects
+
+- FoodResQ
+- FitAI
+- Inventory Management System
+- Personal Portfolio Website
+
+## 🌐 Connect With Me
+
+- GitHub: https://github.com/agastin-8
+- LinkedIn: https://www.linkedin.com/in/agastin-j-2909a13a0/
+
+---
+
+<h3 align="center">
+  Learning | Building | Innovating 🚀
+</h3>
